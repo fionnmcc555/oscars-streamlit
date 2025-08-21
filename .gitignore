@@ -1,0 +1,5 @@
+# Ignore secret config files
+.streamlit/secrets.toml
+
+# Ignore virtual environment
+.venv/
